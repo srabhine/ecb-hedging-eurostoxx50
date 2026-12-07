@@ -58,3 +58,5 @@ jupyter notebook notebooks/ECB_hedge_analysis.ipynb
 ## Limitations
 
 Delayed, transcribed quotes; judgmental scenarios without probabilities; no backtest of past ECB days; sticky-strike volatility with a parallel shock; beta of 1; no dividends, fees or market impact. The 18 December expiry leaves less than a day of time value after the decision; if the same shock hit on 4 December, the outright put would initially do better than the spread.
+
+Sources, timestamps and caveats for every input are listed in [data/README.md](data/README.md).
